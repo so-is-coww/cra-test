@@ -115,7 +115,7 @@ def read_attendance_file() -> list[str]:
     return attendance_data_list
     
 
-def insert_attendancy_data(attendance_data_list: list[str]):
+def insert_attendancy_data(attendance_data_list: list[str])->dict[str, Player]:
     player_info = {}
     for attendance_data in attendance_data_list:
         parts = attendance_data.strip().split()
